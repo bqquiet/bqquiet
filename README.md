@@ -22,40 +22,15 @@ Websites, interactive tools, Telegram and Discord bots, and CRM integrations. I 
   <img src="assets/stack.svg" alt="Tech stack: n8n, Make.com, KeyCRM, OpenAI, Claude, Telegram, Discord, JavaScript, TypeScript, React, Node.js, FastAPI, PostgreSQL, SQLite, Cloudflare, Docker, Python" width="100%">
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🚀 Projects
 
-**[Gravity Evromisto](https://github.com/bqquiet/gravity-evromisto-estimate)**  
-Interactive plans, 4 packages, 24 PDF estimates  
-<sub>JavaScript · Cloudflare Workers · D1 · Python</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[CRIPSIZE Discord Bot](https://github.com/bqquiet/crip-bot-dc)**  
-Moderation, applications, voting, temp voice  
-<sub>Python · discord.py · SQLite</sub>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[bequiet.](https://github.com/bqquiet/bequiet-master-ua)**  
-Portfolio and blog with admin panel  
-<sub>Vanilla JS · Node.js · Express · Socket.IO</sub>
-
-</td>
-<td valign="top">
-
-**Log Analyzer**  
-Desktop log classifier, TXT / JSON export  
-<sub>Python · PyQt5</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/bqquiet/gravity-evromisto-estimate"><img src="assets/project-evromisto.svg" width="48%" alt="Gravity Evromisto"></a>
+  <a href="https://github.com/bqquiet/crip-bot-dc"><img src="assets/project-discord-bot.svg" width="48%" alt="CRIPSIZE Discord Bot"></a>
+  <br>
+  <a href="https://github.com/bqquiet/bequiet-master-ua"><img src="assets/project-bequiet.svg" width="48%" alt="bequiet. portfolio"></a>
+  <img src="assets/project-log-analyzer.svg" width="48%" alt="Log Analyzer">
+</p>
 
 ## 🎓 Education
 
