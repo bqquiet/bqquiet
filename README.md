@@ -22,23 +22,40 @@ Websites, interactive tools, Telegram and Discord bots, and CRM integrations. I 
   <img src="assets/stack.svg" alt="Tech stack: n8n, Make.com, KeyCRM, OpenAI, Claude, Telegram, Discord, JavaScript, TypeScript, React, Node.js, FastAPI, PostgreSQL, SQLite, Cloudflare, Docker, Python" width="100%">
 </p>
 
-## 🚀 Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Gravity Evromisto](https://github.com/bqquiet/gravity-evromisto-estimate)** · [website](https://evromisto.gravity.com.ua/)  
-Interactive plans for 6 apartments, 4 packages and 24 PDF estimates  
-`JavaScript` `Cloudflare Workers` `D1` `Python`
+**[Gravity Evromisto](https://github.com/bqquiet/gravity-evromisto-estimate)**  
+Interactive plans, 4 packages, 24 PDF estimates  
+<sub>JavaScript · Cloudflare Workers · D1 · Python</sub>
+
+</td>
+<td width="50%" valign="top">
 
 **[CRIPSIZE Discord Bot](https://github.com/bqquiet/crip-bot-dc)**  
-Moderation, applications, voting and temp voice channels  
-`Python` `discord.py` `SQLite`
+Moderation, applications, voting, temp voice  
+<sub>Python · discord.py · SQLite</sub>
 
-**[bequiet.](https://github.com/bqquiet/bequiet-master-ua)** · [website](https://bqquiet.github.io/bequiet-master-ua/)  
-Personal portfolio and blog with an admin panel  
-`Vanilla JS` `Node.js` `Express` `SQLite` `Socket.IO`
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[bequiet.](https://github.com/bqquiet/bequiet-master-ua)**  
+Portfolio and blog with admin panel  
+<sub>Vanilla JS · Node.js · Express · Socket.IO</sub>
+
+</td>
+<td valign="top">
 
 **Log Analyzer**  
-Desktop log classifier with TXT / JSON export  
-`Python` `PyQt5`
+Desktop log classifier, TXT / JSON export  
+<sub>Python · PyQt5</sub>
+
+</td>
+</tr>
+</table>
 
 ## 🎓 Education
 
