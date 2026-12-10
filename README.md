@@ -1,36 +1,49 @@
 # Hi, I'm Andrii "bequiet" BAKALEIKO 📌
 
-#### Trainee Software Developer
+#### **AI Automation Engineer** 
+
+Websites, interactive tools, Telegram and Discord bots, and CRM integrations. I build the product and the automation around it. Software Engineering student, based in Ternopil, Ukraine.
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Animated terminal: a webhook handler syncing a CRM lead, drafting a reply with AI and notifying Telegram" width="100%">
+</p>
 
 ---
+## ⚙️ What I do
 
-Motivated student with a strong foundation in software engineering principles and hands-on experience in web development. Passionate about building clean, maintainable code and continuously learning new technologies. Seeking a Junior Software Developer position to apply academic knowledge and grow professionally.
+- **Automation and integrations:** two-way CRM sync, webhooks, Make.com and n8n scenarios
+- **Bots and AI:** Telegram and Discord bots, OpenAI and Claude integrations, hosted on a VPS
+- **Web tools:** interactive calculators, estimates and dashboards, with PDF generation
+- **Support:** access issues, reproducing bugs, verifying fixes, writing guides for colleagues
 
-### ⚙️ Tech Stack
+## 🛠️ Stack
 
-* **Languages:**<br>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+| | |
+|---|---|
+| **Automation** | `n8n` `Make.com` `Google Apps Script` `REST API` `Webhooks` `KeyCRM` `Worksection` |
+| **AI and bots** | `OpenAI API` `Claude` `Telegram Bot API` `Mini Apps` `Discord API` `aiogram` `discord.py` |
+| **Web and server** | `JavaScript` `TypeScript` `HTML` `CSS` `React` `Vite` `Three.js` `Node.js` `Express` `FastAPI` |
+| **Data and deploy** | `PostgreSQL` `SQLite` `Supabase` `Cloudflare Workers / D1` `Docker Compose` `VPS` `Git` |
+| **Desktop and docs** | `Python` `PyQt5` `PySide6` `Electron` `ReportLab` `pypdf` |
 
-* **Web & Database:**<br>
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+## 🚀 Projects
 
-* **Tools:**<br>
-  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+| Project | What it is | Stack |
+|---|---|---|
+| [**Gravity Evromisto**](https://github.com/bqquiet/gravity-evromisto-estimate) · [site](https://evromisto.gravity.com.ua/) | Interactive plans for 6 apartments, 4 packages, 24 PDF estimates | JavaScript, Cloudflare Workers, D1, Python |
+| [**CRIPSIZE Discord Bot**](https://github.com/bqquiet/crip-bot-dc) | Moderation, applications, voting, temp voice channels | Python, discord.py, SQLite |
+| [**bequiet.**](https://github.com/bqquiet/bequiet-master-ua) · [site](https://bqquiet.github.io/bequiet-master-ua/) | Personal portfolio and blog with admin panel | Vanilla JS, Node.js, Express, SQLite, Socket.IO |
+| **Log Analyzer** | Desktop log classifier with TXT / JSON export | Python, PyQt5 |
 
-### 🚀 Featured Projects
+## 🎓 Education
 
-* 💬 **[Chat Platform MVP](https://github.com/TNTU-F2-Software-Engineering/Andrii-BAKALEIKO-SE201-2025-2026)** — A real-time, multi-threaded messaging server and client built with Python TCP sockets. Supports dynamic routing and lays the foundation for E2E encryption.
-* 🤖 **[CRIPSIZE Bot](https://github.com/bqquiet/crip-bot-dc)** — A Discord community management bot with an automated recruitment system and advanced multi-embed messaging capabilities.
-* 🌐 **[Personal Portfolio](https://bqquiet.github.io/bequiet-master-ua/)** — A responsive developer portfolio featuring a dynamic administration panel for the news section.
+B.Sc. Software Engineering, Ternopil Ivan Puluj National Technical University (2025 to present) · English B2
 
-### 📈 GitHub Stats
+## 📬 Let's Connect
 
-[![Andrii's GitHub Streak](https://streak-stats.demolab.com/?user=bqquiet&theme=radical&hide_border=true)](https://github.com/bqquiet)
-
-### 📫 Let's Connect
-
-* **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
-* **LinkedIn:** [andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
+- **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
+- **LinkedIn:** [linkedin.com/in/andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
+- **GitHub:** [github.com/bqquiet](https://github.com/bqquiet)
 
 ---
 
